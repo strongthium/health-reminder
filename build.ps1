@@ -47,10 +47,10 @@ function Invoke-Dotnet {
     if ($LASTEXITCODE -ne 0) { throw "dotnet $($args -join ' ') failed (exit code $LASTEXITCODE)." }
 }
 
-# .NET 10 SDK
+# The .NET 10 SDK, or a later one: it builds for .NET 10 too.
 $sdks = @(& dotnet --list-sdks 2>$null)
-if (-not ($sdks | Where-Object { $_ -match '^10\.' })) {
-    throw 'The .NET 10 SDK is needed to build: https://dotnet.microsoft.com/download/dotnet/10.0'
+if (-not ($sdks | Where-Object { $_ -match '^(\d+)\.' -and [int]$Matches[1] -ge 10 })) {
+    throw 'The .NET 10 SDK (or later) is needed to build: https://dotnet.microsoft.com/download/dotnet/10.0'
 }
 
 # The version: VERSION, changed first by -Version or -Bump.

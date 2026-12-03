@@ -231,7 +231,7 @@ hand, and it says when it's time to get more.
 
 Download a zip from [Releases](../../releases/latest), or take the `.exe` straight from [`public/`](public), which
 always holds the latest build: `health-reminder.exe`, about 3 MB, for Windows 10 and 11 on x64
-PCs. It runs on the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) installed on the PC,
+PCs. It runs on the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) or a later one installed on the PC,
 which Microsoft Update keeps patched. Without it, Windows offers to download it.
 
 The program is small because it draws with what Windows and .NET already have: WPF, with Windows 11's own look (light

@@ -14,7 +14,7 @@ install: put it where you like and run it.
 | | |
 |---|---|
 | **Windows** | Windows 10 or 11, x64 |
-| **.NET** | the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0), which Microsoft Update keeps patched. Without it, Windows offers to download it the first time the program is started |
+| **.NET** | the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) or a later one, which Microsoft Update keeps patched. Without it, Windows offers to download it the first time the program is started |
 | **The internet** | only to look medication up (DailyMed, RxNorm, Health Canada), for Help from Claude if you turn it on, and for About's update check. Reminders ring without it |
 | **A webcam** | only for reminders set to record a video |
 

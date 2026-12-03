@@ -28,7 +28,10 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
         with:
-          dotnet-version: 10.0.x
+          # .NET 10, which the programs target and the tests run on, and the .NET 11 SDK, which builds.
+          dotnet-version: |
+            10.0.x
+            11.0.x
       - run: dotnet test
 
   build:
@@ -38,7 +41,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-dotnet@a98b56852c35b8e3190ac28c8c2271da59106c68 # v6.0.0
         with:
-          dotnet-version: 10.0.x
+          # The .NET 11 SDK builds it, for .NET 10.
+          dotnet-version: 11.0.x
       - name: Publish
         shell: bash
         run: |
@@ -97,4 +101,4 @@ jobs:
             --repo "$GITHUB_REPOSITORY" \
             --target "$GITHUB_SHA" \
             --title "health-reminder $VERSION" \
-            --notes "Built from $GITHUB_SHA on the deploy branch. For Windows 10 and 11 on x64 PCs: unpack and run \`health-reminder.exe\` (about 3 MB). It runs on the .NET 10 Desktop Runtime installed on the PC (https://dotnet.microsoft.com/download/dotnet/10.0), which Microsoft Update keeps patched. The SHA-256 checksum is in SHA256SUMS."
+            --notes "Built from $GITHUB_SHA on the deploy branch. For Windows 10 and 11 on x64 PCs: unpack and run \`health-reminder.exe\` (about 3 MB). It runs on the .NET 10 Desktop Runtime or a later one installed on the PC (https://dotnet.microsoft.com/download/dotnet/10.0), which Microsoft Update keeps patched. The SHA-256 checksum is in SHA256SUMS."
