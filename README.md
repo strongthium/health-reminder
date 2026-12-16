@@ -785,14 +785,19 @@ The other free, MIT-licensed tools from Strongthium Labs, each built by GitHub A
   </tr>
   <tr>
     <td width="64" align="center" valign="top">
+      <a href="https://github.com/strongthium/which-windows"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/dark/usb.svg"><img src="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/light/usb.svg" width="48" height="48" alt="Strongthium Which Windows icon"></picture></a>
+    </td>
+    <td valign="top">
+      <a href="https://github.com/strongthium/which-windows"><b>Strongthium Which Windows</b></a><br>
+      <sub><b>Windows installer USB and ISO version checker, for Windows.</b> Which Windows a setup USB drive or ISO installs: every edition, with its version, build and date.</sub>
+    </td>
+    <td width="64" align="center" valign="top">
       <a href="https://github.com/strongthium/word-link"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/dark/link.svg"><img src="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/light/link.svg" width="48" height="48" alt="Strongthium Word Link icon"></picture></a>
     </td>
     <td valign="top">
       <a href="https://github.com/strongthium/word-link"><b>Strongthium Word Link</b></a><br>
       <sub><b>Clue finder for word-association party games, for Windows.</b> The board by colour in, a one-word clue out: the word that links the most of yours and keeps clear of the rest.</sub>
     </td>
-    <td></td>
-    <td></td>
   </tr>
 </table>
 
