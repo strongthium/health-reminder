@@ -108,6 +108,10 @@
               <TextBlock Style="{StaticResource Caption}" Text="A CFML server for Windows and Linux: Adobe ColdFusion and Lucee applications on .NET, web server and all, in one program." />
             </StackPanel>
             <StackPanel Margin="0,0,16,0">
+              <TextBlock FontWeight="SemiBold"><Hyperlink NavigateUri="https://strongthium.com/self-hosted-music-server" RequestNavigate="Link_RequestNavigate">Strongthium Music</Hyperlink></TextBlock>
+              <TextBlock Style="{StaticResource Caption}" Text="A self-hosted music server for Windows and Linux: the songs you own streamed to any browser, with karaoke and a studio to make your own." />
+            </StackPanel>
+            <StackPanel Margin="0">
               <TextBlock FontWeight="SemiBold"><Hyperlink NavigateUri="https://strongthium.com/video-conferencing-dial-up-modem" RequestNavigate="Link_RequestNavigate">Strongthium Convey</Hyperlink></TextBlock>
               <TextBlock Style="{StaticResource Caption}" Text="Video conferences between Windows PCs, over the Internet, a dial-up modem or a cable." />
             </StackPanel>

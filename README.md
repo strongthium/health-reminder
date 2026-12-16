@@ -803,7 +803,7 @@ The other free, MIT-licensed tools from Strongthium Labs, each built by GitHub A
 
 ## More from Strongthium
 
-Strongthium Labs also makes software for running your own servers and Windows PCs, for talking to your customers, and for billing your hours, at [strongthium.com](https://strongthium.com):
+Strongthium Labs also makes software for running your own servers and Windows PCs, for talking to your customers, for billing your hours, and for playing the music you own, at [strongthium.com](https://strongthium.com):
 
 <table>
   <tr>
@@ -872,14 +872,19 @@ Strongthium Labs also makes software for running your own servers and Windows PC
   </tr>
   <tr>
     <td width="64" align="center" valign="top">
+      <a href="https://strongthium.com/self-hosted-music-server"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/dark/music-server.svg"><img src="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/light/music-server.svg" width="48" height="48" alt="Strongthium Music icon"></picture></a>
+    </td>
+    <td valign="top">
+      <a href="https://strongthium.com/self-hosted-music-server"><b>Strongthium Music</b></a><br>
+      <sub><b>Self-hosted music server for Windows and Linux.</b> Streams the songs you own to any browser, with karaoke, radios, podcasts and a studio to make your own.</sub>
+    </td>
+    <td width="64" align="center" valign="top">
       <a href="https://strongthium.com/video-conferencing-dial-up-modem"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/dark/convey.svg"><img src="https://raw.githubusercontent.com/strongthium/.github/main/profile/icons/light/convey.svg" width="48" height="48" alt="Strongthium Convey icon"></picture></a>
     </td>
     <td valign="top">
       <a href="https://strongthium.com/video-conferencing-dial-up-modem"><b>Strongthium Convey</b></a><br>
       <sub><b>Video conferencing for Windows.</b> Video, sound and text chat between Windows PCs, over the Internet, a dial-up modem or a cable.</sub>
     </td>
-    <td></td>
-    <td></td>
   </tr>
 </table>
 
